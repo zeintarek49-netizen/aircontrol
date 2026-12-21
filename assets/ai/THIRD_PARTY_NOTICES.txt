@@ -1,0 +1,10 @@
+AirControl bundles or depends on the following open-source components.
+Please confirm the current license text of each before distributing a paid product.
+
+- Electron (MIT) - https://www.electronjs.org
+- robotjs (MIT) - https://github.com/octalmage/robotjs
+- MediaPipe Tasks Vision (Apache-2.0) - https://www.npmjs.com/package/@mediapipe/tasks-vision
+  Apache-2.0 requires keeping the license and any NOTICE file with redistributed copies.
+- MediaPipe Hand Landmarker model - see the MediaPipe model card for its license terms
+  (downloaded by "npm run setup").
+- electron-builder (MIT) - used only to build the installer, not shipped

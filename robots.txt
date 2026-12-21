@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://zeintarek49-netizen.github.io/aircontrol/sitemap.xml

@@ -1,0 +1,417 @@
+<!DOCTYPE html>
+<html lang="en" class="no-js">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>AirControl - Control your PC with your hand or head, using your webcam</title>
+    <meta name="description" content="AirControl turns the webcam you already have into a touch-free mouse. Point, pinch and scroll in the air, or control your computer with your head. Private, offline, free for 14 days.">
+    <meta name="theme-color" content="#060a14">
+    <link rel="icon" type="image/png" href="assets/img/favicon.png">
+    <link rel="apple-touch-icon" href="assets/img/icon-512.png">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="AirControl - Your webcam is now your mouse">
+    <meta property="og:description" content="Control your PC with a wave of your hand or a turn of your head. No extra hardware. Free for 14 days.">
+    <meta property="og:url" content="https://zeintarek49-netizen.github.io/aircontrol/">
+    <meta property="og:image" content="https://zeintarek49-netizen.github.io/aircontrol/assets/img/og.png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <link rel="canonical" href="https://zeintarek49-netizen.github.io/aircontrol/">
+    <meta name="twitter:card" content="summary_large_image">
+    <link rel="stylesheet" href="assets/style.css">
+    <script>document.documentElement.classList.remove("no-js");</script>
+    <script src="assets/config.js"></script>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+
+<header class="site-header" id="top">
+    <nav class="container nav" aria-label="Main">
+        <a class="brand" href="index.html"><img src="assets/img/logo.svg" alt="" width="36" height="36">AirControl</a>
+        <div class="nav-links" id="navLinks">
+            <a href="#try">Live demo</a>
+            <a href="#modes">How it works</a>
+            <a href="#features">Features</a>
+            <a href="#pricing">Pricing</a>
+            <a href="#faq">FAQ</a>
+        </div>
+        <div class="nav-cta">
+            <a class="btn btn-ghost btn-small" href="#pricing">See pricing</a>
+            <a class="btn btn-primary btn-small" href="download.html">Try free</a>
+        </div>
+        <button class="menu-button" id="menuButton" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="navLinks">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+        </button>
+    </nav>
+</header>
+
+<main id="main">
+
+<!-- ================= HERO ================= -->
+<section class="hero">
+    <div class="hero-grid-bg"></div>
+    <div class="container hero-inner">
+        <a class="pill reveal" href="#try"><b>NEW</b> Try it live in your browser, right now</a>
+        <h1 class="reveal">Your webcam is now <span class="grad-text">your mouse.</span></h1>
+        <p class="lead reveal">Control your PC with a wave of your hand, or just a turn of your head.
+            No gloves. No extra hardware. No touching. Just the camera you already have.</p>
+        <div class="hero-ctas reveal">
+            <a class="btn btn-primary btn-lg" href="download.html">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v11m0 0-4.5-4.5M12 15l4.5-4.5M5 20h14"/></svg>
+                <span>Download free for <span data-cfg="trialDays">14</span> days</span>
+            </a>
+            <a class="btn btn-ghost btn-lg" href="#try">
+                <svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5.5v13a1 1 0 0 0 1.5.86l10.4-6.5a1 1 0 0 0 0-1.72L9.5 4.64A1 1 0 0 0 8 5.5Z"/></svg>
+                Try the live demo
+            </a>
+        </div>
+        <div class="hero-note reveal">
+            <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><path d="m5 12 5 5 9-10"/></svg>No credit card</span>
+            <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><path d="m5 12 5 5 9-10"/></svg>Windows 10 &amp; 11</span>
+            <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><path d="m5 12 5 5 9-10"/></svg>Works 100% offline</span>
+        </div>
+
+        <div class="showcase reveal" id="showcase">
+            <div class="float-chip chip-1"><span class="emoji">👌</span><div>Pinch to click<small>thumb + index finger</small></div></div>
+            <div class="float-chip chip-2"><span class="emoji">🙂</span><div>Head control<small>no hands needed</small></div></div>
+            <div class="float-chip chip-3"><span class="emoji">🔒</span><div>Private by design<small>nothing leaves your PC</small></div></div>
+            <div class="showcase-frame">
+                <div class="window-dots"><i></i><i></i><i></i></div>
+                <img src="assets/img/app-home.png" alt="The AirControl app home screen with a Start AirControl button and a choice between hand and head control" width="1213" height="623">
+                <div class="ghost-cursor" aria-hidden="true">
+                    <div class="ring"></div>
+                    <div class="pop"></div>
+                    <svg viewBox="0 0 24 24"><path d="M5 3v16l4.2-3.9 2.9 6.3 3.2-1.5-2.9-6.2 5.6-.3Z" fill="#fff" stroke="#06101c" stroke-width="1.2" stroke-linejoin="round"/></svg>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ================= STRIP ================= -->
+<section class="strip" aria-label="AirControl at a glance">
+    <div class="container strip-inner">
+        <div class="stat reveal"><b class="grad-text">30 fps</b><span>real-time AI tracking</span></div>
+        <div class="stat reveal"><b class="grad-text">0 bytes</b><span>of video ever uploaded</span></div>
+        <div class="stat reveal"><b class="grad-text">3 ways</b><span>to control: hand, still, head</span></div>
+        <div class="stat reveal"><b class="grad-text"><span data-cfg="trialDays">14</span> days</b><span>free, every feature</span></div>
+    </div>
+</section>
+
+<!-- ================= LIVE DEMO ================= -->
+<section class="section" id="try">
+    <div class="container">
+        <div class="section-head reveal">
+            <span class="eyebrow">Live demo</span>
+            <h2>Don't believe it? <span class="grad-text">Try it now.</span></h2>
+            <p>Turn on your camera and pop the bubbles with your finger. The same AI that runs inside AirControl,
+                running right here in your browser.</p>
+        </div>
+
+        <div class="demo-wrap reveal">
+            <div class="demo-stage" id="demoStage">
+                <video id="demoVideo" playsinline muted></video>
+                <canvas id="demoCanvas"></canvas>
+                <div class="demo-hud" id="demoHud" hidden>
+                    <span class="hud-chip live" id="demoState">● LIVE</span>
+                    <span class="hud-chip" id="demoTimer">0 popped</span>
+                </div>
+                <div class="demo-overlay" id="demoOverlay">
+                    <h3>Your hand is the mouse</h3>
+                    <p id="demoMessage">Raise one hand in front of your camera. Point to move, pinch to pop.</p>
+                    <button class="btn btn-primary btn-lg" id="demoStart" type="button">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 10l5-3v10l-5-3"/><rect x="3" y="6" width="12" height="12" rx="2.5"/></svg>
+                        <span id="demoStartLabel">Start the live demo</span>
+                    </button>
+                    <span class="privacy">🔒 Runs only in your browser. Nothing is recorded or uploaded.</span>
+                </div>
+            </div>
+
+            <div class="demo-side">
+                <div class="demo-step active" data-step="1">
+                    <span class="num">1</span>
+                    <div><h4>Show your hand</h4><p>Hold up one hand, palm toward the screen, about an arm's length away.</p></div>
+                </div>
+                <div class="demo-step" data-step="2">
+                    <span class="num">2</span>
+                    <div><h4>Point to move</h4><p>The glowing cursor follows your index finger.</p></div>
+                </div>
+                <div class="demo-step" data-step="3">
+                    <span class="num">3</span>
+                    <div><h4>Pinch to click</h4><p>Touch thumb and index finger on a bubble to pop it.</p></div>
+                </div>
+                <div class="demo-score">
+                    <b class="grad-text" id="demoScore">0</b>
+                    <p id="demoScoreText">bubbles popped. Now imagine this on your whole computer.</p>
+                    <a class="btn btn-primary btn-block" style="margin-top:14px" href="download.html">Get the full app free</a>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ================= MODES ================= -->
+<section class="section" id="modes">
+    <div class="container">
+        <div class="section-head reveal">
+            <span class="eyebrow">One app, three ways to control</span>
+            <h2>Made for <span class="grad-text">every body.</span></h2>
+            <p>Pick the style that feels natural on day one. Switch any time with one click.</p>
+        </div>
+        <div class="cards-3">
+            <article class="card reveal">
+                <div class="icon">✋</div>
+                <h3>Hand gestures</h3>
+                <p>Point to move, pinch to click, two fingers to scroll. Feels like a touchscreen made of air.</p>
+                <ul><li>Click, double click, right click</li><li>Drag and drop windows and files</li><li>Swipe for Back / Forward</li></ul>
+            </article>
+            <article class="card reveal">
+                <span class="tag">Accessible</span>
+                <div class="icon">👆</div>
+                <h3>Hold still to click</h3>
+                <p>No pinching, no finger strength needed. Point and rest for a moment: it clicks for you.</p>
+                <ul><li>Floating click panel: right, double, drag</li><li>Glowing ring shows the timer</li><li>Adjustable hold time</li></ul>
+            </article>
+            <article class="card reveal">
+                <span class="tag">No hands</span>
+                <div class="icon">🙂</div>
+                <h3>Head control</h3>
+                <p>Turn your head a little to move the cursor. Click by holding still or by opening your mouth briefly.</p>
+                <ul><li>Tiny movements, no body moving</li><li>Lock and unlock with your mouth</li><li>On-screen keyboard one click away</li></ul>
+            </article>
+        </div>
+
+        <div class="gesture-grid" style="margin-top:44px" aria-label="Hand gestures">
+            <div class="gesture reveal"><span class="g-emoji">☝️</span><b>Move</b><span>point your finger</span></div>
+            <div class="gesture reveal"><span class="g-emoji">👌</span><b>Click</b><span>pinch</span></div>
+            <div class="gesture reveal"><span class="g-emoji">✌️</span><b>Scroll</b><span>two fingers</span></div>
+            <div class="gesture reveal"><span class="g-emoji">🤏</span><b>Drag</b><span>hold the pinch</span></div>
+            <div class="gesture reveal"><span class="g-emoji">🖐️</span><b>Wake</b><span>open palm</span></div>
+            <div class="gesture reveal"><span class="g-emoji">✊</span><b>Lock</b><span>make a fist</span></div>
+        </div>
+    </div>
+</section>
+
+<!-- ================= SPLIT FEATURES ================= -->
+<section class="section" id="features" style="padding-top:40px">
+    <div class="container">
+        <div class="split">
+            <div class="reveal">
+                <span class="eyebrow">Ready in 60 seconds</span>
+                <h2>Install. Press Start. <span class="grad-text">Wave.</span></h2>
+                <p class="big">A friendly welcome tour asks how you'd like to control your computer and sets everything up for you. No settings to figure out, no manual to read.</p>
+                <ul class="checks">
+                    <li><span class="ci">1</span><div><b>Download and install</b><span>One small installer for Windows 10 and 11.</span></div></li>
+                    <li><span class="ci">2</span><div><b>Choose hand or head</b><span>The tour picks the right settings for you.</span></div></li>
+                    <li><span class="ci">3</span><div><b>Raise your hand</b><span>Open palm to wake. You're in control.</span></div></li>
+                </ul>
+            </div>
+            <div class="shot reveal"><img src="assets/img/app-gestures.png" alt="The AirControl gestures page showing move, pinch to click, two-finger scroll, drag and drop, right click and wake and lock" width="1213" height="623" loading="lazy"></div>
+        </div>
+
+        <div class="split reverse">
+            <div class="reveal">
+                <span class="eyebrow">Built for accessibility</span>
+                <h2>Small movements. <span class="grad-text">Big freedom.</span></h2>
+                <p class="big">For people with limited hand movement, tremor, injuries or RSI, AirControl adapts to you, not the other way around.</p>
+                <ul class="checks">
+                    <li><span class="ci">✓</span><div><b>Three pointer styles</b><span>Direct, touchpad or joystick: pick what needs the least effort.</span></div></li>
+                    <li><span class="ci">✓</span><div><b>Steady cursor</b><span>Smart smoothing calms shaky movement without lag.</span></div></li>
+                    <li><span class="ci">✓</span><div><b>Floating click panel</b><span>Right click, double click, drag, scroll and keyboard, always one glance away.</span></div></li>
+                    <li><span class="ci">✓</span><div><b>Sounds and a cursor ring</b><span>Know exactly what happened, without looking.</span></div></li>
+                </ul>
+            </div>
+            <div class="shot reveal">
+                <img src="assets/img/app-access.png" alt="The AirControl Comfort and Access page with choices for hand or head control, clicking style, pointer style and scrolling" width="1213" height="623" loading="lazy">
+                <img class="shot-toolbar" src="assets/img/app-toolbar.png" alt="The floating click panel with Click, Right, Double, Drag, Scroll, Keys and Lock buttons" width="92" height="560" loading="lazy">
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ================= USE CASES ================= -->
+<section class="section" style="padding-top:20px">
+    <div class="container">
+        <div class="section-head reveal">
+            <span class="eyebrow">Where people use it</span>
+            <h2>Once you try it, <span class="grad-text">you'll find reasons.</span></h2>
+        </div>
+        <div class="uses">
+            <div class="use reveal"><span class="e">♿</span><h3>Limited mobility</h3><p>Use a computer independently with head control or gentle hand movement.</p></div>
+            <div class="use reveal"><span class="e">🍳</span><h3>Messy hands</h3><p>Scroll a recipe or a manual while cooking, painting or fixing things.</p></div>
+            <div class="use reveal"><span class="e">🎤</span><h3>Presentations</h3><p>Move through slides with a swipe, a few steps from your laptop.</p></div>
+            <div class="use reveal"><span class="e">🛋️</span><h3>From the couch</h3><p>Pause, play and scroll videos on a laptop or TV-connected PC.</p></div>
+        </div>
+    </div>
+</section>
+
+<!-- ================= FEATURE GRID ================= -->
+<section class="section" style="padding-top:20px">
+    <div class="container">
+        <div class="section-head reveal">
+            <span class="eyebrow">Everything included</span>
+            <h2>Smart where it counts.</h2>
+        </div>
+        <div class="features reveal">
+            <div class="feature"><div class="fi"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v3M12 18v3M3 12h3M18 12h3"/><circle cx="12" cy="12" r="4"/></svg></div><h3>Smart Setup</h3><p>A one-minute calibration learns your hand, so clicks land exactly where you point.</p></div>
+            <div class="feature"><div class="fi"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="11" width="14" height="9" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg></div><h3>No accidental clicks</h3><p>It sleeps until you wake it with an open palm, and locks itself when your hand leaves.</p></div>
+            <div class="feature"><div class="fi"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 4h12v16H6z"/><path d="M10 9h4M10 13h4"/></svg></div><h3>Emergency pause</h3><p>Press <kbd>Ctrl</kbd>+<kbd>Alt</kbd>+<kbd>P</kbd> or touch your real mouse and it steps aside instantly.</p></div>
+            <div class="feature"><div class="fi"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12a8 8 0 0 1 14-5.3M20 12a8 8 0 0 1-14 5.3"/><path d="M18 3v4h-4M6 21v-4h4"/></svg></div><h3>Self-healing camera</h3><p>If the camera freezes or you unplug it, AirControl reconnects on its own.</p></div>
+            <div class="feature"><div class="fi"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="7" width="16" height="10" rx="2"/><path d="M21 11v2M7 10v4"/></svg></div><h3>Battery saver</h3><p>Uses less power when your laptop is unplugged, and pauses when the PC sleeps.</p></div>
+            <div class="feature"><div class="fi"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12h4l3-7 4 14 3-7h4"/></svg></div><h3>Works everywhere</h3><p>Browsers, Office, video players, file explorer: any app that uses a mouse.</p></div>
+        </div>
+    </div>
+</section>
+
+<!-- ================= PRIVACY ================= -->
+<section class="section" style="padding-top:20px">
+    <div class="container">
+        <div class="band reveal">
+            <div>
+                <span class="eyebrow">Private by design</span>
+                <h2>Your camera never <span class="grad-text">leaves your PC.</span></h2>
+                <p>All the AI runs on your own computer. Pictures from your camera are looked at for a split second to find your hand, then thrown away. Nothing is recorded, stored or sent anywhere, and it works with the internet switched off.</p>
+                <div class="privacy-list">
+                    <div>No recording</div><div>No cloud processing</div>
+                    <div>No account needed</div><div>Works offline</div>
+                </div>
+            </div>
+            <div class="lock-visual" aria-hidden="true"><div class="shield">🛡️</div></div>
+        </div>
+    </div>
+</section>
+
+<!-- ================= PRICING ================= -->
+<section class="section" id="pricing">
+    <div class="container">
+        <div class="section-head reveal">
+            <span class="eyebrow">Simple pricing</span>
+            <h2>Try everything free. <span class="grad-text">Then decide.</span></h2>
+            <p>Start with the full app free for <span data-cfg="trialDays">14</span> days. No credit card, no account. Keep going only if you love it.</p>
+        </div>
+        <div class="pricing">
+            <article class="plan featured reveal">
+                <span class="badge">Start here</span>
+                <h3>Free trial</h3>
+                <p class="plan-sub">The complete app, no limits</p>
+                <div class="price"><b>$0</b><span>for <span data-cfg="trialDays">14</span> days</span></div>
+                <p class="price-note">No credit card. No sign-up.</p>
+                <ul>
+                    <li>Hand, hold-still and head control</li>
+                    <li>Smart Setup and click panel</li>
+                    <li>Every feature unlocked</li>
+                    <li>Upgrade any time inside the app</li>
+                </ul>
+                <a class="btn btn-primary btn-block btn-lg" href="download.html">Download free trial</a>
+                <p class="fine">Takes about a minute to install</p>
+            </article>
+
+            <article class="plan reveal">
+                <h3>Monthly</h3>
+                <p class="plan-sub">Flexible, cancel any time</p>
+                <div class="price"><b data-price="monthly">$20</b><span>/ month</span></div>
+                <p class="price-note">Billed monthly.</p>
+                <ul>
+                    <li>Everything in the app</li>
+                    <li>All new features and updates</li>
+                    <li>Email support</li>
+                    <li>Cancel in one click</li>
+                </ul>
+                <a class="btn btn-ghost btn-block btn-lg" data-buy="monthly" href="download.html">Buy monthly</a>
+                <p class="fine">Tip: start with the free trial first</p>
+            </article>
+
+            <article class="plan reveal">
+                <span class="badge" style="background:var(--good)">Best value</span>
+                <h3>Yearly</h3>
+                <p class="plan-sub">For everyday use</p>
+                <div class="price"><b data-price="yearly">$150</b><span>/ year</span></div>
+                <p class="price-note"><span data-price="yearly-per-month">$12.50</span>/month. <span class="save" data-price="save">Save 37%</span></p>
+                <ul>
+                    <li>Everything in Monthly</li>
+                    <li>Priority email support</li>
+                    <li>Locked-in price for the year</li>
+                    <li>Cancel any time</li>
+                </ul>
+                <a class="btn btn-ghost btn-block btn-lg" data-buy="yearly" href="download.html">Buy yearly</a>
+                <p class="fine">One payment, a full year of control</p>
+            </article>
+        </div>
+        <div class="pricing-foot reveal">
+            <span>Secure checkout</span><span>Taxes handled for you</span><span>License key sent by email</span>
+        </div>
+    </div>
+</section>
+
+<!-- ================= FAQ ================= -->
+<section class="section" id="faq" style="padding-top:30px">
+    <div class="container">
+        <div class="section-head reveal">
+            <span class="eyebrow">Questions</span>
+            <h2>Good questions.</h2>
+        </div>
+        <div class="faq reveal">
+            <details><summary>Do I need any special camera or hardware?</summary>
+                <p>No. Any built-in laptop webcam or USB webcam works. No gloves, sensors or extra devices.</p></details>
+            <details><summary>Which computers does it work on?</summary>
+                <p>Windows 10 and Windows 11 (64-bit). A Mac version is not available yet.</p></details>
+            <details><summary>Is my camera recorded or sent anywhere?</summary>
+                <p>Never. Everything runs on your own computer, and AirControl works with the internet turned off. Pictures are used for a split second to find your hand or face and are then discarded.</p></details>
+            <details><summary>What happens after the free trial?</summary>
+                <p>The app keeps opening, but mouse control pauses until you enter a license key. Buy a plan, paste the key from your email into Settings, and you're back in control in seconds.</p></details>
+            <details><summary>Can I use it without my hands at all?</summary>
+                <p>Yes. Head control moves the cursor with small head turns, and you click by holding still or by briefly opening your mouth. The floating click panel gives you right click, double click, drag, scroll and the on-screen keyboard.</p></details>
+            <details><summary>Will it click by accident while I'm talking or typing?</summary>
+                <p>AirControl stays locked until you wake it on purpose (an open palm, or opening your mouth for two seconds in head mode), and locks again when your hand leaves the camera. You can also pause it any time with Ctrl+Alt+P.</p></details>
+            <details><summary>Does it work in a dark room or with glasses?</summary>
+                <p>It works in normal indoor light and with glasses. In a very dark room the camera can't see your hand well, and AirControl will tell you to add some light.</p></details>
+            <details><summary>Does it work with every app and game?</summary>
+                <p>It works with any app that uses a normal mouse pointer: browsers, Office, file explorer, video players and more. Windows doesn't allow ordinary apps to control windows running as administrator, and some games read the mouse in their own way.</p></details>
+            <details><summary>How do I cancel?</summary>
+                <p>Use the link in your purchase email to manage or cancel your subscription in one click. You keep access until the end of the period you paid for.</p></details>
+            <details><summary>Is AirControl a medical device?</summary>
+                <p>No. It is an assistive computer-input app. It is not intended to diagnose or treat any condition.</p></details>
+        </div>
+    </div>
+</section>
+
+<!-- ================= FINAL CTA ================= -->
+<section class="final">
+    <div class="container">
+        <img class="logo-big" src="assets/img/logo.svg" alt="" width="96" height="96">
+        <h2 class="reveal">The future of the mouse is <span class="grad-text">no mouse at all.</span></h2>
+        <p class="reveal">Free for <span data-cfg="trialDays">14</span> days. Installed in a minute. Yours to keep exploring.</p>
+        <div class="hero-ctas reveal">
+            <a class="btn btn-primary btn-lg" href="download.html">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v11m0 0-4.5-4.5M12 15l4.5-4.5M5 20h14"/></svg>
+                Download AirControl free
+            </a>
+        </div>
+    </div>
+</section>
+
+</main>
+
+<footer class="site-footer">
+    <div class="container">
+        <div class="footer-grid">
+            <div>
+                <a class="brand" href="index.html" style="margin-bottom:14px"><img src="assets/img/logo.svg" alt="" width="32" height="32">AirControl</a>
+                <p>Touch-free computing with the webcam you already have.</p>
+            </div>
+            <div><h4>Product</h4><a href="#try">Live demo</a><a href="#features">Features</a><a href="#pricing">Pricing</a><a href="download.html">Download</a></div>
+            <div><h4>Help</h4><a href="download.html#install">Install guide</a><a href="download.html#activate">Activate a license</a><a href="#faq">FAQ</a><a data-mail href="#">Contact support</a></div>
+            <div><h4>Legal</h4><a href="privacy.html">Privacy policy</a><a href="terms.html">Terms &amp; refunds</a></div>
+        </div>
+        <div class="footer-bottom">
+            <span>© <span data-year>2026</span> <span data-cfg="companyName">AirControl</span>. All rights reserved.</span>
+            <span>Made for everyone. Private by design.</span>
+        </div>
+    </div>
+</footer>
+
+<div class="mobile-cta" id="mobileCta"><a class="btn btn-primary btn-lg" href="download.html"><span>Download free for <span data-cfg="trialDays">14</span> days</span></a></div>
+
+<script src="assets/site.js"></script>
+<script type="module" src="assets/demo.js"></script>
+</body>
+</html>
