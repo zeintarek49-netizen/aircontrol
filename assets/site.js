@@ -113,18 +113,30 @@
             const text = document.getElementById("osWarningText");
             if (text) {
                 text.textContent = isMobile
-                    ? "You're on a phone or tablet. AirControl is a Windows PC app: open this page on your computer to install it."
+                    ? "You're on a phone or tablet. AirControl is a Windows PC app: send yourself this link and open it on your computer."
                     : "AirControl is for Windows 10 and 11 PCs. Open this page on your Windows computer to install it.";
             }
+        }
+        const pageUrl = location.href.split("#")[0];
+        const title = "AirControl for Windows";
+        const email = document.getElementById("emailLink");
+        const whatsapp = document.getElementById("whatsappLink");
+        const share = document.getElementById("shareLink");
+        if (email) email.href = "mailto:?subject=" + encodeURIComponent(title) + "&body=" + encodeURIComponent("Open this on your PC: " + pageUrl);
+        if (whatsapp) whatsapp.href = "https://wa.me/?text=" + encodeURIComponent(title + ": " + pageUrl);
+        if (share && navigator.share) {
+            share.hidden = false;
+            // Closing the share sheet without choosing anything is not an error.
+            share.addEventListener("click", () => navigator.share({ title, url: pageUrl }).catch(() => {}));
         }
         const copy = document.getElementById("copyLink");
         if (copy) {
             copy.addEventListener("click", async () => {
                 try {
-                    await navigator.clipboard.writeText(location.href.split("#")[0]);
+                    await navigator.clipboard.writeText(pageUrl);
                     copy.textContent = "Link copied";
                 } catch (e) {
-                    copy.textContent = location.href.split("#")[0];
+                    copy.textContent = pageUrl;
                 }
             });
         }
