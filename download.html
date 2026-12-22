@@ -48,7 +48,12 @@
 
         <div class="os-warning" id="osWarning" hidden style="margin-top:34px">
             <span id="osWarningText">AirControl is for Windows 10 and 11 PCs.</span><br>
-            <button class="btn btn-ghost btn-small" id="copyLink" type="button">Copy the link to this page</button>
+            <div class="os-warning-actions">
+                <button class="btn btn-primary btn-small" id="shareLink" type="button" hidden>Send the link to my PC</button>
+                <a class="btn btn-ghost btn-small" id="emailLink" href="#">Email it to myself</a>
+                <a class="btn btn-ghost btn-small" id="whatsappLink" href="#" target="_blank" rel="noopener">WhatsApp</a>
+                <button class="btn btn-ghost btn-small" id="copyLink" type="button">Copy the link</button>
+            </div>
         </div>
 
         <div class="download-card">
